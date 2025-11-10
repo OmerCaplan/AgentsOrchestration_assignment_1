@@ -33,10 +33,6 @@ python main.py
 ![Chat Example](screenshots/chat_example.png)
 *Example conversation showing user and AI interactions*
 
-### File Operations
-![Save/Load Dialog](screenshots/save_load.png)
-*Save and load conversation functionality*
-
 ## 🚀 Features
 
 - **Simple Chat Interface**: Clean, user-friendly GUI built with Tkinter
